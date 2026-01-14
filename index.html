@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>MOD APK Download</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  background: linear-gradient(135deg, #000, #0b0b0b);
+  color: #00ff9c;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 360px;
+  background: #050505;
+  border: 1px solid #00ff9c33;
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 0 35px #00ff9c22;
+}
+
+.box img {
+  width: 110px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 20px;
+  color: #00ff9c;
+}
+
+.version {
+  font-size: 13px;
+  color: #7affc8;
+}
+
+.desc {
+  font-size: 14px;
+  color: #b7ffe4;
+  margin: 15px 0;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #00ff9c;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #003b2a;
+  color: #777;
+}
+
+.log {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: #050505;
+  border: 1px solid #00ff9c55;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  width: 280px;
+}
+
+.popup-box h2 {
+  color: #00ff9c;
+  margin-bottom: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>ziperr_mods</h1>
+  <p class="version">Premium Unlocked</p>
+
+  <p class="desc">
+    No ads • VIP aktif • Stable version
+  </p>
+
+  <button id="btn" onclick="start()">DOWNLOAD APK</button>
+  <div class="log" id="log"></div>
+</div>
+
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <h2>pencet lagi ngab</h2>
+    <p>File siap diunduh</p>
+  </div>
+</div>
+
+<script>
+let timer = 3;
+
+function start() {
+  const btn = document.getElementById("btn");
+  const log = document.getElementById("log");
+
+  btn.disabled = true;
+  btn.innerText = "CHECKING SERVER...";
+
+  let interval = setInterval(() => {
+    log.innerText = "Memulai download dalam " + timer + " detik";
+    timer--;
+
+    if (timer < 0) {
+      clearInterval(interval);
+      document.getElementById("popup").style.display = "flex";
+
+      setTimeout(() => {
+        window.location.href = "https://www.mediafire.com/file/hp8np61h7b10klw/Netflix.apk/file";
+      }, 1500);
+    }
+  }, 1000);
+}
+</script>
+
+</body>
+</html>
